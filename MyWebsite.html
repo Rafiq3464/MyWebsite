@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: #333;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      font-weight: 600;
+    }
+
+    header p {
+      opacity: 0.9;
+      margin-top: 10px;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+
+    .profile {
+      text-align: center;
+    }
+
+    .profile img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #667eea;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      color: #444;
+    }
+
+    p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .info p {
+      margin: 6px 0;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #667eea;
+      color: white;
+      padding: 6px 12px;
+      border-radius: 20px;
+      margin: 5px;
+      font-size: 0.8rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: white;
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Mohamed Rafiq</h1>
+  <p>Welcome to my personal website ✨</p>
+</header>
+
+<div class="container">
+  <div class="card profile">
+    <img src="your-photo.jpg" alt="My Photo">
+    <h2>About Me</h2>
+    <p>My name is Mohamed Rafiq. I just completed 10th standard. Now I am learning HTML , CSS and JavaScript.</p>
+  </div>
+
+  <div class="card info">
+    <h2>Personal Information</h2>
+    <p><strong>Name:</strong> Mohamed Rafiq</p>
+    <p><strong>Age:</strong> 15</p>
+    <p><strong>Email:</strong> mohamedrafiq3464@gmail.com</p>
+    <p><strong>Address:</strong> No.7/38, Velmurugan nagar, 2nd Avenue, Kolathur, Chennai-600099</p>
+    <p><strong>Country:</strong> India</p>
+    <p><strong>Birthday:</strong> 23.11.2010</p>
+    <p><strong>Mother's Name:</strong> Fathima</p>
+    <p><strong>Father's Name:</strong> Abdul Azeez</p>
+    <p><strong>School:</strong> Everwin Matriculation Higher Secondary School</p>
+  </div>
+
+  <div class="card skills">
+    <h2>Skills</h2>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Mohamed Rafiq | Designed by Mohamed Rafiq 💻</p>
+</footer>
+
+</body>
+</html>
